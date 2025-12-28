@@ -1,0 +1,57 @@
+{
+    "cannon1_winter" : {
+        "x0" : 0,
+        "y0" : 0,
+        "theta" : 40,
+        "v0" : 700,
+        "T" : 273,
+        "resistance_type" : "Adiabatic",
+        "style" : "r-"
+    },
+    "cannon2_winter" : {
+        "x0" : 0,
+        "y0" : 0,
+        "theta" : 45,
+        "v0" : 700,
+        "T" : 273,
+        "resistance_type" : "Adiabatic",
+        "style" : "r-"
+    },
+    "cannon3_winter" : {
+        "x0" : 0,
+        "y0" : 0,
+        "theta" : 50,
+        "v0" : 700,
+        "T" : 273,
+        "resistance_type" : "Adiabatic",
+        "style" : "r-"
+    },
+    "cannon4_winter" : {
+        "x0" : 0,
+        "y0" : 0,
+        "theta" : 55,
+        "v0" : 700,
+        "T" : 273,
+        "resistance_type" : "Adiabatic",
+        "style" : "r-"
+    },
+    "cannon5_winter" : {
+        "x0" : 0,
+        "y0" : 0,
+        "theta" : 60,
+        "v0" : 700,
+        "T" : 273,
+        "resistance_type" : "Adiabatic",
+        "style" : "r-"
+    },
+    "cannon6_winter" : {
+        "x0" : 0,
+        "y0" : 0,
+        "theta" : 65,
+        "v0" : 700,
+        "T" : 273,
+        "resistance_type" : "Adiabatic",
+        "style" : "r-"
+    }
+    
+}

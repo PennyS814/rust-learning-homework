@@ -1,0 +1,98 @@
+{
+    "cannon1" : {
+        "x0" : 0,
+        "y0" : 0,
+        "theta" : 30,
+        "v0" : 700,
+        "resistance_type" : "Isothermal",
+        "style" : "r-"
+    },
+    "cannon2" : {
+        "x0" : 0,
+        "y0" : 0,
+        "theta" : 35,
+        "v0" : 700,
+        "resistance_type" : "Isothermal",
+        "style" : "r-"
+    },
+    "cannon3" : {
+        "x0" : 0,
+        "y0" : 0,
+        "theta" : 40,
+        "v0" : 700,
+        "resistance_type" : "Isothermal",
+        "style" : "r-"
+    },
+    "cannon4" : {
+        "x0" : 0,
+        "y0" : 0,
+        "theta" : 45,
+        "v0" : 700,
+        "resistance_type" : "Isothermal",
+        "style" : "r-"
+    },
+    "cannon5" : {
+        "x0" : 0,
+        "y0" : 0,
+        "theta" : 50,
+        "v0" : 700,
+        "resistance_type" : "Isothermal",
+        "style" : "r-"
+    },
+    "cannon6" : {
+        "x0" : 0,
+        "y0" : 0,
+        "theta" : 55,
+        "v0" : 700,
+        "resistance_type" : "Isothermal",
+        "style" : "r-"
+    },
+    "cannon1_d" : {
+        "x0" : 0,
+        "y0" : 0,
+        "theta" : 30,
+        "v0" : 700,
+        "resistance_type" : "Adiabatic",
+        "style" : "b-"
+    },
+    "cannon2_d" : {
+        "x0" : 0,
+        "y0" : 0,
+        "theta" : 35,
+        "v0" : 700,
+        "resistance_type" : "Adiabatic",
+        "style" : "b-"
+    },
+    "cannon3_d" : {
+        "x0" : 0,
+        "y0" : 0,
+        "theta" : 40,
+        "v0" : 700,
+        "resistance_type" : "Adiabatic",
+        "style" : "b-"
+    },
+    "cannon4_d" : {
+        "x0" : 0,
+        "y0" : 0,
+        "theta" : 45,
+        "v0" : 700,
+        "resistance_type" : "Adiabatic",
+        "style" : "b-"
+    },
+    "cannon5_d" : {
+        "x0" : 0,
+        "y0" : 0,
+        "theta" : 50,
+        "v0" : 700,
+        "resistance_type" : "Adiabatic",
+        "style" : "b-"
+    },
+    "cannon6_d" : {
+        "x0" : 0,
+        "y0" : 0,
+        "theta" : 55,
+        "v0" : 700,
+        "resistance_type" : "Adiabatic",
+        "style" : "b-"
+    }
+}
